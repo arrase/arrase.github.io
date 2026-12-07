@@ -157,7 +157,7 @@ hide:
         <span class="card-badge">Docs →</span>
       </div>
       <h3>GCP Arch</h3>
-      <p>A standalone Go CLI that discovers read-only GCP topologies, synthesizes multi-view architectures with Gemini 4 on Vertex AI, and renders offline PDF, 3x PNG, and HTML dossiers.</p>
+      <p>A standalone Go CLI that discovers read-only GCP topologies, synthesizes multi-view architectures with Gemini 4 on Vertex AI, and outputs a draw.io file.</p>
     </div>
     <div class="card-tags">
       <span class="card-tag">Go</span>
